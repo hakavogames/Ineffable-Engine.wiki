@@ -1,5 +1,5 @@
 # Introduction
-The Ineffable Engine is a [LibGDX](https://github.com/libgdx/libgdx) game engine made to run especially 2D games.
+The Ineffable Engine is a 2d game engine built upon [LibGDX](https://github.com/libgdx/libgdx).
 
 # Features
 Currently the features in the Ineffable Engine are:
