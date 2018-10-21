@@ -14,10 +14,10 @@ Although the engine doesn't have too many features at the moment here is a to do
 * Parallax Scrolling Effect
 
 Some of those features will take a while to implement so here is a photo of a puppy you can stare at until they are done:
-![](https://i.imgur.com/y0iXrIN.jpg)
+![Bailey](https://i.imgur.com/y0iXrIN.jpg)
 
 And a photo of a cat:
-
+![Toby](https://i.imgur.com/Dgo9vWi.jpg)
 
 
 
