@@ -8,6 +8,8 @@ Currently the features in the Ineffable Engine are:
 * Tiled Background
 * Tileset Support
 * Parallax Scrolling Effect
+* Sound System
+* Events
 
 Although the engine doesn't have too many features at the moment here is a to do list of the features we want to implement:
 * Mod Support
