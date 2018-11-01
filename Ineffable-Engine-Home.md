@@ -1,6 +1,8 @@
 # Introduction
 The Ineffable Engine is a 2d game engine built upon [LibGDX](https://github.com/libgdx/libgdx).
 
+***
+
 # Features
 Currently the features in the Ineffable Engine are:
 * Basic Particle System
