@@ -12,3 +12,8 @@ You can install Netbeans from their official website [here](https://netbeans.org
 
 If you don't have the [Gradle](https://gradle.org/) plugin installed in [Netbeans](https://netbeans.org/), do the following:
 Go to Tools -> Plugins and select the Available Plugins ribbon. Then search for [Gradle](https://gradle.org/), select it and press install. Then follow the steps the installer gets you through.
+
+
+***
+
+For the first tutorial to to [Hello World](https://github.com/hakavogames/Ineffable-Engine/wiki/Hello-World).
