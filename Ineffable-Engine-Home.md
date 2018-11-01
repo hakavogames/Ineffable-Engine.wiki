@@ -22,3 +22,8 @@ Some of those features will take a while to implement so here is a photo of a pu
 
 And a photo of a cat:
 ![Toby](https://i.imgur.com/Dgo9vWi.jpg)
+
+
+***
+
+To install Ineffable Engine go to [Installing Ineffable Engine](https://github.com/hakavogames/Ineffable-Engine/wiki/Installing-Ineffable-Engine).
